@@ -4,19 +4,19 @@
 ## eIDAS conform  Certificates for Website Authentication 
 ## Certificate Policy & Certification Practice Statement
 
-### ver. 3.21
+### ver. 3.22
 
-### Date of effect: 2026-11-08
+### Date of effect: 2026-12-08
 
 
 ````
 OID                           1.3.6.1.4.1.21528.2.1.1.236
-Version                       3.21
+Version                       3.22
 First version date of effect  2025-05-15
 Security classification       PUBLIC
 Approved by                   Gergely Vanczák
-Date of approval              2026-11-04
-Date of effect                2026-11-08
+Date of approval              2026-12-08
+Date of effect                2026-12-08
 ````
 
 Microsec Ltd.
@@ -33,6 +33,7 @@ Hungary, H-1033 Budapest, Ángel Sanz Briz str. 13.
 | 3.20    | 2026-05-13  | - Revision <br> - Certificate modification or re-key initiated by the Service Provider. <br> - New subordinate CA units.|
 | 3.20.1  | 2026-09-16  | - Revision <br> - No Cross-Signed certificates for other CA <br> - No Third Parties for validation tasks <br> - Registration Number for EV certificates <br> - CAA record processing rules <br> - High-Risk certificate applications <br> - Allow unspecified revocation reason for user revocation requests <br> - Measure validity intervals in seconds <br> - Training requirements <br> - Logging <br> - EV certificate validity <br> - Indemnification <br> - Severability|
 | 3.21    | 2026-11-08  | - Revision <br>  - Access management, privileged access. <br> - New test websites. |
+| 3.22    | 2026-12-08  | - Adding ECDSA NIST P-384 CA units. |
 
 © 2026, Microsec ltd. All rights reserved.
 
@@ -508,8 +509,8 @@ document.
 Issuer              e-Szignó Certification Authority
 Document name       eIDAS conform Certificates for Website Authentication
                     Certificate Policy & Certification Practice Statement
-Document version    3.21
-Date of effect      2026-11-08
+Document version    3.22
+Date of effect      2026-12-08
 ```
 The list and identification information of the Certificate Policies that can be used according to
 the present CP/CPS can be found in section 1.2.1.
@@ -621,7 +622,7 @@ The CP/CPS is related to the provision and usage of the services described in se
 
 **Temporal Scope**
 
-The present version of the CP/CPS is effective from the "2026-11-08" date of effect, until withdrawal. 
+The present version of the CP/CPS is effective from the "2026-12-08" date of effect, until withdrawal. 
 The effect automatically terminates at the cessation of the services 
 or at the issuance of the newer version of the CP/CPS.
 
@@ -1051,6 +1052,10 @@ In accordance with the requirements of the "Chrome Root Program Policy" [59]:
     according to the [MWJSN] (OID:1.3.6.1.4.1.21528.2.1.1.170 Certificate Policy in the 
     "e-Szigno TLS Root CA 2023" hierarchy.
     The Certification Unit is also certified by "Microsec e-Szigno Root CA 2009".
+- "e-Szigno ECC Qualified TLS CA 2026"
+    This Certification Unit issues only Qualified Website Authentication Certificates
+    according to the [MWJSN] (OID:1.3.6.1.4.1.21528.2.1.1.170 Certificate Policy in the
+    "e-Szigno TLS Root CA 2023" hierarchy.	
 - "e-Szigno Qualified TLS CA 2026"
     This Certification Unit issues only Qualified Website Authentication Certificates
     according to the [MWJSN] (OID:1.3.6.1.4.1.21528.2.1.1.170 Certificate Policy in the
@@ -1067,6 +1072,12 @@ In accordance with the requirements of the "Chrome Root Program Policy" [59]:
     This Certification Unit issues only DV (Domain Validated) Website Authentication Certificates
     in the "e-Szigno TLS Root CA 2023" hierarchy.
 - "e-Szigno OV TLS CA 2026"
+    This Certification Unit issues only OV (Organization Validated) Website Authentication
+    Certificates in the "e-Szigno TLS Root CA 2023" hierarchy.
+- "e-Szigno ECC DV TLS CA 2026"
+    This Certification Unit issues only DV (Domain Validated) Website Authentication Certificates
+    in the "e-Szigno TLS Root CA 2023" hierarchy.
+- "e-Szigno ECC OV TLS CA 2026"
     This Certification Unit issues only OV (Organization Validated) Website Authentication
     Certificates in the "e-Szigno TLS Root CA 2023" hierarchy.
 
